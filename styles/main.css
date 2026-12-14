@@ -1,0 +1,172 @@
+@font-face {
+  font-family: 'Inter var';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url(/fonts/Inter-roman.latin.var.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Inter var';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url(/fonts/Inter-italic.latin.var.woff2) format('woff2');
+  font-named-instance: 'Italic';
+}
+
+@font-face {
+  font-family: 'ET Book';
+  src: url(/fonts/etbookot-roman-webfont.woff2) format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ET Book';
+  src: url(/fonts/et-book-semi-bold-old-style-figures.woff) format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ET Book';
+  src: url(/fonts/etbookot-bold-webfont.woff2) format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ET Book';
+  src: url(/fonts/etbookot-italic-webfont.woff2) format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url(/fonts/source-serif-4-latin-wght-normal.woff2) format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url(/fonts/source-serif-4-latin-wght-italic.woff2) format('woff2');
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --font-serif-display: 'ET Book', Georgia, 'Times New Roman', serif;
+  --font-serif-text: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter var', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
+
+  --ink: #26231e;
+  --ink-body: #3d3a34;
+  --ink-link: #2e2b26;
+  --ink-underline: rgba(46, 43, 38, 0.38);
+  --ink-muted: #6e695f;
+  --paper: #fbfaf6;
+  --rule: rgba(46, 43, 38, 0.12);
+}
+
+html.dark,
+[data-theme='dark'] {
+  --ink: #efebe2;
+  --ink-body: #cfc9bf;
+  --ink-link: #e3ddd2;
+  --ink-underline: rgba(227, 221, 210, 0.42);
+  --ink-muted: #a8a195;
+  --paper: #131110;
+  --rule: rgba(227, 221, 210, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: subpixel-antialiased;
+  font-feature-settings: 'case' 1, 'cpsp' 1, 'dlig' 1, 'cv01' 1, 'cv02',
+    'cv03' 1, 'cv04' 1;
+  font-variation-settings: 'wght' 450;
+  font-variant: common-ligatures contextual;
+  letter-spacing: -0.02em;
+}
+
+@media screen and (min-device-pixel-ratio: 1.5),
+  screen and (min-resolution: 1.5dppx) {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.page-shell {
+  max-width: 47rem;
+  margin: 0 auto;
+  padding: 2.25rem 1.35rem 6rem 1.35rem;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 3rem;
+  font-size: 0.92rem;
+}
+
+.theme-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.theme-btn:hover {
+  opacity: 0.75;
+}
+
+.not-prose {
+  font-family: var(--font-sans);
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.site-footer {
+  margin-top: 5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.site-footer a {
+  color: var(--ink-muted);
+  text-decoration: underline;
+  text-decoration-color: var(--ink-underline);
+}

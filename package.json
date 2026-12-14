@@ -1,0 +1,29 @@
+{
+  "name": "leon",
+  "description": "3D swimming and muscle-activation replay from a single camera and an Oura Ring (47M transformer + physics solver).",
+  "license": "MIT",
+  "homepage": "https://share.thomas.md/swimming",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Th0rgal/leon.git"
+  },
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "check": "tsc --noEmit && bun app/swimming/tools/test-pool-pace.mjs && bun app/swimming/tools/test-playback.mjs && bun app/swimming/tools/test-hybrid.mjs && bun app/swimming/tools/test-display.mjs && bun app/swimming/tools/test-motion.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.8.2"
+  }
+}
