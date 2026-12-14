@@ -2,7 +2,7 @@
 
 [Watch all 43 clips in one video](https://kear9ofynjndqeod.public.blob.vercel-storage.com/swimming/2026-11-29/session_v5_43loops.mp4) · [Frame-by-frame timing](../../../public/swimming/v5/chapters_v5.json) · [SHA-256 checksums](SHA256SUMS) · [Back to LEON](../README.md)
 
-I filmed one end of an 18 m pool. Each clip follows one pass through the camera’s view. I blurred the far lane and back wall and trimmed the end of clip 14 to remove a bystander. These links point to the processed MP4s used by the replay.
+I filmed one end of an 18 m pool. Each clip follows one pass through the camera’s view. I blurred the far lane and back wall and trimmed the end of clip 14 to remove a bystander. These links point to the processed MP4s used by the replay, and you may reuse them under the repository’s [MIT License](../../../LICENSE).
 
 **Session** is time since the recording started. **Video** is time in the 9:23 montage, with the gaps removed. Use the session clock to [line up the Oura readings](../sessionData.ts). The chapter file keeps the exact timestamps.
 

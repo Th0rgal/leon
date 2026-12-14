@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Reference Footage & Session Data
-
-The background-blurred swimming reference clips (`app/swimming/references/`),
-2D/3D pose tracks (`public/swimming/poses/`), anonymized wearable session
-series (`app/swimming/sessionData.ts`), and precomputed `SWM5` replay binaries
-(`public/swimming/v5/`) included in or indexed by this repository are likewise
-released by Thomas Marchand under the terms of the MIT License above and may be
-freely reused, remixed, and adapted for your own projects.
